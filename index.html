@@ -1,11 +1,168 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <title>Yudi Ding</title>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Yudi Ding — undergraduate student in philosophy at Xiamen University, working primarily on quantitative modal logic.">
+  <title>Yudi Ding | Academic Homepage</title>
+  <style>
+    :root {
+      --paper:#fff; --ink:#202a31; --muted:#626d75; --accent:#244f68;
+      --rule:#dce2e5; --soft:#f2f5f6; --max:960px;
+    }
+    * {box-sizing:border-box}
+    html {scroll-behavior:smooth; scroll-padding-top:90px}
+    body {margin:0;color:var(--ink);background:var(--paper);font:16px/1.75 Georgia,'Times New Roman',serif;-webkit-font-smoothing:antialiased}
+    a {color:var(--accent);text-decoration:none}
+    a:hover,a:focus-visible {text-decoration:underline;text-underline-offset:4px}
+    .wrap {width:min(var(--max),calc(100% - 64px));margin:auto}
+    header {border-bottom:1px solid var(--rule);background:#fff}
+    .masthead {min-height:74px;display:flex;align-items:center;justify-content:space-between;gap:24px}
+    .wordmark {font-size:20px;font-weight:bold;letter-spacing:-.03em;color:var(--ink);white-space:nowrap}
+    nav {display:flex;gap:25px;flex-wrap:wrap;font:14px/1.5 system-ui,-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif}
+    nav a {color:var(--muted)}
+    nav a:hover {color:var(--accent)}
+    main {padding:65px 0 70px}
+    .intro {display:grid;grid-template-columns:176px 1fr;gap:42px;align-items:start;padding:0 0 48px}
+    .portrait {aspect-ratio:4/5;position:relative;background:var(--soft);border:1px solid var(--rule);display:grid;place-items:center;overflow:hidden}
+    .portrait img {position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center}
+    .initials {color:#476579;font-size:42px;letter-spacing:-.06em}
+    h1,h2,h3,p {margin:0}
+    h1 {font-size:clamp(40px,6vw,61px);font-weight:normal;line-height:1.1;letter-spacing:-.045em;margin:1px 0 7px}
+    .affiliation {font:15px/1.65 system-ui,-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;color:var(--muted);margin-bottom:21px}
+    .intro p {max-width:670px;font-size:17px;line-height:1.75}
+    .intro p+p {margin-top:10px}
+    .intro .contact {font:14px/1.65 system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;margin-top:17px;overflow-wrap:anywhere}
+    .contact a {text-decoration:underline;text-underline-offset:3px}
+    section {padding:31px 0;border-top:1px solid var(--rule)}
+    h2 {font-size:27px;font-weight:normal;letter-spacing:-.025em;line-height:1.3;margin-bottom:16px;color:#25475b}
+    .interests {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:4px 32px;margin:0;padding:0;list-style:none}
+    .interests li {position:relative;padding-left:17px}
+    .interests li::before {content:'·';position:absolute;left:0;color:var(--accent);font-weight:bold}
+    .entry {display:grid;grid-template-columns:128px minmax(0,1fr);gap:24px;padding:13px 0}
+    .entry+.entry {border-top:1px solid #edf0f1}
+    .date,.meta {font:13px/1.65 system-ui,-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;color:var(--muted)}
+    .date {padding-top:3px}
+    .entry h3 {font-size:17px;line-height:1.5;font-weight:bold}
+    .entry p {margin-top:4px}
+    .entry .meta {margin-top:5px}
+    .cardless-list {margin:0;padding-left:22px}
+    .cardless-list li {padding:4px 0}
+    footer {border-top:1px solid var(--rule);padding:23px 0;color:var(--muted);font:13px/1.6 system-ui,-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif}
+    .footer-inner {display:flex;justify-content:space-between;gap:20px}
+    @media(max-width:650px){
+      .wrap {width:calc(100% - 36px)}
+      .masthead {min-height:0;padding:17px 0;display:block}
+      nav {gap:9px 17px;margin-top:12px}
+      main {padding:34px 0 45px}
+      .intro {grid-template-columns:100px minmax(0,1fr);gap:19px;padding-bottom:35px}
+      .initials {font-size:30px}
+      h1 {font-size:38px}
+      .affiliation {font-size:13px;margin-bottom:12px}
+      .intro p {font-size:15.5px}
+      .interests {grid-template-columns:1fr}
+      section {padding:25px 0}
+      .entry {grid-template-columns:1fr;gap:3px}
+      .date {padding:0}
+    }
+    @media(max-width:390px){.intro {display:block}.portrait {width:115px;margin-bottom:23px}}
+    @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+  </style>
 </head>
 <body>
-    <h1>Yudi Ding</h1>
-    <p>Welcome to my academic website!</p>
+  <header>
+    <div class="wrap masthead">
+      <a class="wordmark" href="#home">Yudi Ding</a>
+      <nav aria-label="Main navigation">
+        <a href="#home">Home</a>
+        <a href="#publications">Publications</a>
+        <a href="#talks">Talks &amp; Activities</a>
+        <a href="#teaching">Teaching</a>
+        <a href="#cv">CV</a>
+      </nav>
+    </div>
+  </header>
+  <main id="home" class="wrap">
+    <div class="intro">
+      <div class="portrait">
+        <span class="initials" aria-hidden="true">YD</span>
+        <!-- Upload a personal photo named photo.jpg to display it here. -->
+        <img src="photo.jpg" alt="Yudi Ding" onerror="this.remove()">
+      </div>
+      <div>
+        <h1>Yudi Ding</h1>
+        <div class="affiliation">Department of Philosophy, Xiamen University</div>
+        <p>I am a fourth-year undergraduate student in an integrated bachelor's–master's program at Xiamen University, currently at the first-year master's stage of the program. My master's supervisor is Qian Chen, and I also collaborate closely with Zhiguang Zhao.</p>
+        <p>My research focuses primarily on quantitative modal logic. I am also interested in the interplay between logic and algebra, as well as philosophical questions related to logic.</p>
+        <p class="contact">Email: <a href="mailto:dingyudi0923@gmail.com">dingyudi0923@gmail.com</a></p>
+      </div>
+    </div>
+
+    <section id="research">
+      <h2>Research Interests</h2>
+      <ul class="interests">
+        <li>Quantitative Modal Logic</li>
+        <li>Logic and Algebra</li>
+        <li>Philosophical Questions in Logic</li>
+      </ul>
+    </section>
+
+    <section id="publications">
+      <h2>Publications &amp; Research</h2>
+      <article class="entry">
+        <div class="date">2026</div>
+        <div>
+          <h3>Bimodal Logic with Counting in Image-Finite Kripke Frames</h3>
+          <p class="meta">20th National Conference on Modern Logic (NCML) · Accepted regular paper</p>
+        </div>
+      </article>
+      <article class="entry">
+        <div class="date">2026</div>
+        <div>
+          <h3>Logics for Kleene Algebra with Modal Operators: Kripke-Completeness and FMP</h3>
+          <p class="meta">AILA · Accepted conference paper</p>
+        </div>
+      </article>
+    </section>
+
+    <section id="talks">
+      <h2>Talks &amp; Academic Activities</h2>
+      <div class="entry">
+        <div class="date">2026</div>
+        <div><h3>European Summer School in Logic, Language and Information (ESSLLI)</h3><p class="meta">Participant</p></div>
+      </div>
+      <div class="entry">
+        <div class="date">2025, 2026</div>
+        <div><h3>Summer School in Logic, Tsinghua University</h3><p class="meta">Participant</p></div>
+      </div>
+    </section>
+
+    <section id="teaching">
+      <h2>Teaching</h2>
+      <p>Teaching assistant, Xiamen University:</p>
+      <ul class="cardless-list">
+        <li>Introduction to Philosophy</li>
+        <li>History of Western Philosophy</li>
+      </ul>
+    </section>
+
+    <section id="cv">
+      <h2>Curriculum Vitae</h2>
+      <div class="entry">
+        <div class="date">Education</div>
+        <div><h3>Xiamen University</h3><p>Undergraduate studies in Philosophy (Strong Foundation Program).</p></div>
+      </div>
+      <div class="entry">
+        <div class="date">Honors</div>
+        <div><h3>National Scholarship</h3><p>Recipient in two consecutive academic years.</p></div>
+      </div>
+    </section>
+  </main>
+  <footer>
+    <div class="wrap footer-inner">
+      <span>© Yudi Ding</span>
+      <a href="#home">Back to top</a>
+    </div>
+  </footer>
 </body>
 </html>
