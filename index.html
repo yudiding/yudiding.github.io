@@ -7,66 +7,94 @@
   <title>Yudi Ding | Academic Homepage</title>
   <style>
     :root {
-      --paper:#fff; --ink:#202a31; --muted:#626d75; --accent:#244f68;
-      --rule:#dce2e5; --soft:#f2f5f6; --max:960px;
+      --paper: #fbfaf7;
+      --surface: #fffefa;
+      --ink: #252c29;
+      --muted: #626b66;
+      --accent: #285a4c;
+      --rule: #dedfd7;
+      --soft: #f1f1e9;
+      --max: 1080px;
+      --sans: -apple-system, BlinkMacSystemFont, "Segoe UI", Arial, sans-serif;
+      --serif: Georgia, "Times New Roman", serif;
     }
-    * {box-sizing:border-box}
-    html {scroll-behavior:smooth; scroll-padding-top:90px}
-    body {margin:0;color:var(--ink);background:var(--paper);font:16px/1.75 Georgia,'Times New Roman',serif;-webkit-font-smoothing:antialiased}
-    a {color:var(--accent);text-decoration:none}
-    a:hover,a:focus-visible {text-decoration:underline;text-underline-offset:4px}
-    .wrap {width:min(var(--max),calc(100% - 64px));margin:auto}
-    header {border-bottom:1px solid var(--rule);background:#fff}
-    .masthead {min-height:74px;display:flex;align-items:center;justify-content:space-between;gap:24px}
-    .wordmark {font-size:20px;font-weight:bold;letter-spacing:-.03em;color:var(--ink);white-space:nowrap}
-    nav {display:flex;gap:25px;flex-wrap:wrap;font:14px/1.5 system-ui,-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif}
-    nav a {color:var(--muted)}
-    nav a:hover {color:var(--accent)}
-    main {padding:65px 0 70px}
-    .intro {display:grid;grid-template-columns:176px 1fr;gap:42px;align-items:start;padding:0 0 48px}
-    .portrait {aspect-ratio:4/5;position:relative;background:var(--soft);border:1px solid var(--rule);display:grid;place-items:center;overflow:hidden}
-    .portrait img {position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center}
-    .initials {color:#476579;font-size:42px;letter-spacing:-.06em}
-    h1,h2,h3,p {margin:0}
-    h1 {font-size:clamp(40px,6vw,61px);font-weight:normal;line-height:1.1;letter-spacing:-.045em;margin:1px 0 7px}
-    .affiliation {font:15px/1.65 system-ui,-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;color:var(--muted);margin-bottom:21px}
-    .intro p {max-width:670px;font-size:17px;line-height:1.75}
-    .intro p+p {margin-top:10px}
-    .intro .contact {font:14px/1.65 system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;margin-top:17px;overflow-wrap:anywhere}
-    .contact a {text-decoration:underline;text-underline-offset:3px}
-    section {padding:31px 0;border-top:1px solid var(--rule)}
-    h2 {font-size:27px;font-weight:normal;letter-spacing:-.025em;line-height:1.3;margin-bottom:16px;color:#25475b}
-    .interests {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:4px 32px;margin:0;padding:0;list-style:none}
-    .interests li {position:relative;padding-left:17px}
-    .interests li::before {content:'·';position:absolute;left:0;color:var(--accent);font-weight:bold}
-    .entry {display:grid;grid-template-columns:128px minmax(0,1fr);gap:24px;padding:13px 0}
-    .entry+.entry {border-top:1px solid #edf0f1}
-    .date,.meta {font:13px/1.65 system-ui,-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;color:var(--muted)}
-    .date {padding-top:3px}
-    .entry h3 {font-size:17px;line-height:1.5;font-weight:bold}
-    .entry p {margin-top:4px}
-    .entry .meta {margin-top:5px}
-    .cardless-list {margin:0;padding-left:22px}
-    .cardless-list li {padding:4px 0}
-    footer {border-top:1px solid var(--rule);padding:23px 0;color:var(--muted);font:13px/1.6 system-ui,-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif}
-    .footer-inner {display:flex;justify-content:space-between;gap:20px}
-    @media(max-width:650px){
-      .wrap {width:calc(100% - 36px)}
-      .masthead {min-height:0;padding:17px 0;display:block}
-      nav {gap:9px 17px;margin-top:12px}
-      main {padding:34px 0 45px}
-      .intro {grid-template-columns:100px minmax(0,1fr);gap:19px;padding-bottom:35px}
-      .initials {font-size:30px}
-      h1 {font-size:38px}
-      .affiliation {font-size:13px;margin-bottom:12px}
-      .intro p {font-size:15.5px}
-      .interests {grid-template-columns:1fr}
-      section {padding:25px 0}
-      .entry {grid-template-columns:1fr;gap:3px}
-      .date {padding:0}
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; scroll-padding-top: 105px; }
+    body { margin: 0; color: var(--ink); background: var(--paper); font: 16px/1.78 var(--sans); -webkit-font-smoothing: antialiased; }
+    a { color: var(--accent); text-decoration-line: underline; text-decoration-color: #91ada0; text-underline-offset: 4px; text-decoration-thickness: 1px; }
+    a:hover { color: #17392f; text-decoration-color: currentColor; }
+    a:focus-visible { outline: 2px solid var(--accent); outline-offset: 4px; border-radius: 2px; }
+    .wrap { width: min(var(--max), calc(100% - 72px)); margin: auto; }
+    header { position: sticky; top: 0; z-index: 10; border-bottom: 1px solid var(--rule); background: var(--paper); }
+    .masthead { min-height: 76px; display: flex; align-items: center; justify-content: space-between; gap: 28px; }
+    .wordmark { font: 24px/1.2 var(--serif); font-weight: bold; letter-spacing: -.035em; text-decoration: none; color: var(--ink); white-space: nowrap; }
+    nav { display: flex; align-items: center; gap: 24px; flex-wrap: wrap; font: 13.5px/1.5 var(--sans); }
+    nav a { color: var(--muted); text-decoration: none; padding-block: 6px; }
+    nav a:hover { color: var(--accent); text-decoration: underline; }
+    main { padding: 46px 0 64px; }
+    .intro { display: grid; grid-template-columns: 215px minmax(0, 1fr); gap: 42px; align-items: center; background: var(--soft); border: 1px solid var(--rule); border-radius: 10px; padding: 38px; margin-bottom: 32px; }
+    .portrait { aspect-ratio: 4/5; position: relative; background: #dfe5dc; display: grid; place-items: center; overflow: hidden; border-radius: 6px; border: 1px solid #d6dcd1; }
+    .portrait img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: center; }
+    .initials { color: var(--accent); font: 46px/1.1 var(--serif); letter-spacing: -.04em; }
+    h1, h2, h3, p { margin: 0; }
+    h1 { font: 400 clamp(42px, 5.3vw, 64px)/1.08 var(--serif); letter-spacing: -.05em; color: var(--ink); margin: 0 0 11px; }
+    .affiliation { font-size: 14px; line-height: 1.6; color: var(--accent); font-weight: 600; margin-bottom: 21px; }
+    .intro p { max-width: 740px; font: 16px/1.8 var(--sans); }
+    .intro p+p { margin-top: 12px; }
+    .intro .contact { font: 14px/1.65 var(--sans); margin-top: 20px; overflow-wrap: anywhere; color: var(--muted); }
+    .contact a { font-weight: 500; text-decoration-color: var(--accent); }
+    section { display: grid; grid-template-columns: 205px minmax(0, 1fr); column-gap: 42px; row-gap: 11px; padding: 31px 2px; border-top: 1px solid var(--rule); align-items: start; }
+    section > :not(h2) { grid-column: 2; min-width: 0; }
+    h2 { grid-column: 1; grid-row: 1; font: 400 27px/1.22 var(--serif); letter-spacing: -.025em; color: var(--accent); }
+    .interests { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 8px 24px; padding: 0; margin: 0; list-style: none; }
+    .interests li { position: relative; padding-left: 16px; }
+    .interests li::before { content: '·'; position: absolute; left: 0; color: var(--accent); font-weight: bold; }
+    .entry { display: grid; grid-template-columns: 76px minmax(0,1fr); gap: 20px; padding: 2px 0 13px; }
+    .entry+.entry { border-top: 1px solid #e8e9e2; padding: 16px 0 7px; }
+    .date,.meta { font: 13px/1.65 var(--sans); color: var(--muted); }
+    .date { padding-top: 3px; font-variant-numeric: tabular-nums; }
+    .entry h3 { font: 600 16.5px/1.55 var(--sans); color: var(--ink); letter-spacing: -.01em; overflow-wrap: anywhere; }
+    .entry p { margin-top: 5px; }
+    .entry .meta { margin-top: 5px; }
+    #publications > p { color: var(--muted); font-size: 14px; }
+    .cardless-list { margin: 0; padding-left: 21px; }
+    .cardless-list li { padding: 3px 0; }
+    .cardless-list li::marker { color: var(--accent); }
+    #cv .entry { grid-template-columns: 94px minmax(0,1fr); }
+    footer { border-top: 1px solid var(--rule); padding: 25px 0 30px; color: var(--muted); font: 13px/1.6 var(--sans); }
+    .footer-inner { display: flex; justify-content: space-between; gap: 20px; }
+    @media(max-width: 850px) {
+      nav { gap: 8px 17px; }
+      .intro { gap: 30px; padding: 28px; grid-template-columns: 170px minmax(0,1fr); }
+      section { grid-template-columns: 175px minmax(0,1fr); column-gap: 27px; }
+      .interests { grid-template-columns: 1fr; }
     }
-    @media(max-width:390px){.intro {display:block}.portrait {width:115px;margin-bottom:23px}}
-    @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+    @media(max-width: 650px) {
+      html { scroll-padding-top: 16px; }
+      .wrap { width: calc(100% - 36px); }
+      header { position: static; }
+      .masthead { min-height: 0; display: block; padding: 16px 0 10px; }
+      nav { margin-top: 9px; gap: 3px 16px; }
+      main { padding: 25px 0 40px; }
+      .intro { display: block; padding: 23px; margin-bottom: 23px; }
+      .portrait { width: 142px; margin-bottom: 21px; }
+      h1 { font-size: 41px; }
+      .affiliation { margin-bottom: 13px; font-size: 13px; }
+      .intro p { font-size: 15px; }
+      .intro .contact { margin-top: 16px; font-size: 13px; }
+      section { display: block; padding: 25px 0; }
+      h2 { font-size: 25px; margin-bottom: 17px; }
+      .entry { grid-template-columns: 64px minmax(0,1fr); gap: 12px; }
+      .entry h3 { font-size: 16px; }
+      .entry+.entry { margin-top: 6px; }
+      .cardless-list { margin-top: 7px; }
+    }
+    @media(max-width: 360px) {
+      .intro { padding: 17px; }
+      .entry, #cv .entry { grid-template-columns: 1fr; gap: 2px; }
+      .date { padding: 0; }
+    }
+    @media(prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
   </style>
 </head>
 <body>
